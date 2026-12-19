@@ -1,0 +1,5 @@
+Dec 19 03:10:12 prod-bank-srv sshd[4120]: Accepted publickey for www-data from 185.220.101.4 port 51234 ssh2
+Dec 19 03:11:05 prod-bank-srv bash[4155]: USER=www-data CMD=/usr/bin/find / -perm -4000 2>/dev/null
+Dec 19 03:12:18 prod-bank-srv sudo[4189]: www-data : TTY=pts/0 ; PWD=/var/www/html ; USER=root ; COMMAND=/usr/bin/python3 -c 'import os; os.system("/bin/bash")'
+Dec 19 03:13:02 prod-bank-srv CRON[4210]: (root) CMD (/tmp/.hidden_backdoor.sh)
+Dec 19 03:14:15 prod-bank-srv usermod[4250]: add 'www-data' to group 'sudo'
