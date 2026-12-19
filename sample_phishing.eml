@@ -1,0 +1,10 @@
+Return-Path: <admin@free-promo-server.xyz>
+Received: from mail.free-promo-server.xyz (185.220.101.4) by mail.bank.kg
+Authentication-Results: mail.bank.kg; spf=fail; dkim=fail; dmarc=fail
+From: "MBank Security Department" <security@mbank.kg>
+To: employee@bank.kg
+Subject: URGENT: Your corporate account will be suspended in 2 hours!
+
+Dear Employee,
+Please verify your credentials immediately at: http://mbank-login-verify.xyz
+Failure to comply will result in account termination.

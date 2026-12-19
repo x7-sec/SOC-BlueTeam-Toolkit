@@ -1,0 +1,6 @@
+MZ_HEADER_FAKE_BINARY_DATA_00192837465
+Some normal document text here...
+http://evil-c2-server.xyz
+powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -Command "Invoke-WebRequest"
+185.220.101.4
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run
