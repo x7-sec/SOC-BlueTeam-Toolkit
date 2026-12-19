@@ -12,6 +12,8 @@ An all-in-one Python security operations toolkit designed for **SOC Tier 1 / Tie
    * Safely inspects suspicious binaries without execution by calculating `MD5` and `SHA256` hashes, extracting embedded C2 URLs/IPs, and flagging persistence indicators.
 4. **🚨 Automated Incident Response Playbook (`ir_playbook.py`)**
    * Executes NIST-aligned containment steps (EDR host isolation, AD account disablement, Firewall/DNS IOC blocking) and automatically generates a structured Markdown `INCIDENT_REPORT.md`.
+5. **🐧 Linux Privilege Escalation Hunter (`linux_hunter.py`)**
+   * Detects Linux server privilege escalation attempts in authentication logs, including SUID binary enumeration (`T1548.001`), sudo shell abuse (`T1548.003`), suspicious root cron jobs (`T1053.003`), and unauthorized admin group changes (`T1098`). 
 
 ## 🛠️ Tech Stack
 * **Language:** Python 3 (Standard Library: `email`, `hashlib`, `re`, `collections`, `datetime`)
